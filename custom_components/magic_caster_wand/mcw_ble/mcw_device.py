@@ -13,7 +13,8 @@ from homeassistant.core import HomeAssistant
 from ..common_ble.common import BLEData, build_macro, build_set_led_macro
 from ..common_ble.macros import LedGroup, Macro
 from ..common_ble.session_diagnostics import BLESessionDiagnostics
-from .mcw import McwClient, get_spell_macro
+from .mcw import McwClient
+from .macros import get_spell_macro
 from .remote_tensor_spell_detector import RemoteTensorSpellDetector
 from .spell_tracker import SpellTracker
 
